@@ -13,7 +13,7 @@ export default function Contact() {
   const [sending, setSending] = useState(false);
   const [error, setError] = useState("");
 
- 
+
 const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
   e.preventDefault();
 
@@ -26,11 +26,12 @@ const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
   const data = new FormData(form);
   const visitorName = String(data.get("name") ?? "");
 
+  data.append("access_key", process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY!);
   data.append("subject", `New portfolio enquiry from ${visitorName}`);
   data.append("from_name", "Pallavi's Portfolio");
 
   try {
-    const response = await fetch("/api/contact", {
+    const response = await fetch("https://api.web3forms.com/submit", {
       method: "POST",
       body: data,
     });
