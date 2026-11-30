@@ -3,18 +3,16 @@ import Reveal from "./Reveal";
 const skills = [
   { n: "Branding", e: "🎀" },
   { n: "Illustration", e: "🖍️" },
-  { n: "Packaging", e: "📦" },
   { n: "Lettering", e: "✒️" },
-  { n: "Motion", e: "🎞️" },
   { n: "Social Design", e: "📱" },
 ];
 
-const tools = ["Figma", "Illustrator", "Photoshop", "Procreate", "After Effects", "Canva"];
+const tools = ["Indesign", "Illustrator", "Photoshop", "CorelDRAW", "Canva" , "AI-Tools"];
 
 const stats = [
-  { v: "60+", l: "happy clients", c: "bg-petal" },
-  { v: "120", l: "projects done", c: "bg-lilac" },
-  { v: "4 yrs", l: "of designing", c: "bg-peach" },
+  { v: "2+", l: "happy clients", c: "bg-petal" },
+  { v: "7+", l: "projects done", c: "bg-lilac" },
+  { v: "1 yr", l: "of designing", c: "bg-peach" },
   { v: "∞", l: "cups of chai", c: "bg-mint" },
 ];
 

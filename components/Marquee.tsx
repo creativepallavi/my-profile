@@ -1,7 +1,6 @@
 const items = [
   "Branding",
   "Illustration",
-  "Packaging",
   "Typography",
   "Social Media",
   "Editorial",
